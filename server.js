@@ -24,12 +24,12 @@ const app = express();
 const server = http.createServer(app);
 
 const allowedOrigins = [
-  "https://fortunerealestatellc.netlify.app",
-  "http://127.0.0.1:5500",
-  "http://localhost:5500",
-  "http://127.0.0.1:15000",
-  "http://localhost:15000"
+  "http://localhost:15000",
+  "https://fortunerealestatellc.org",
+  "https://www.fortunerealestatellc.org",
+  "https://fortunerealestatellc.netlify.app"
 ];
+
 
 app.use(cors({
   origin: function (origin, callback) {
